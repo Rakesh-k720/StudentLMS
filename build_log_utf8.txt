@@ -1,0 +1,109 @@
+﻿
+> lms@1.0.0 build
+> next build
+
+Γû▓ Next.js 16.1.6 (Turbopack)
+
+  Running TypeScript ...
+  Creating an optimized production build ...
+node.exe : 
+At C:\Program Files\
+nodejs\npm.ps1:29 
+char:3
++   & $NODE_EXE 
+$NPM_CLI_JS $args
++   ~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~
+    + CategoryInfo  
+            : NotS  
+  pecified: (:Str   
+ ing) [], Remote    
+Exception
+    + FullyQualifie 
+   dErrorId : Nati  
+  veCommandError
+ 
+> Build error 
+occurred
+Error: Turbopack 
+build failed with 1 
+errors:
+./styles/globals.css
+Error evaluating 
+Node.js code
+Error: It looks 
+like you're trying 
+to use 
+`tailwindcss` 
+directly as a 
+PostCSS plugin. The 
+PostCSS plugin has 
+moved to a separate 
+package, so to 
+continue using 
+Tailwind CSS with 
+PostCSS you'll need 
+to install `@tailwin
+dcss/postcss` and 
+update your PostCSS 
+configuration.
+    [at at (C:\Users
+\pk655\OneDrive\Desk
+top\LMS\node_modules
+\tailwindcss\dist\li
+b.js:38:1643)]
+    at turbopack:///
+[turbopack-node]/tra
+nsforms/postcss.ts:5
+6:14 [C:\Users\pk655
+\OneDrive\Desktop\LM
+S\.next\build\chunks
+\[root-of-the-server
+]__6d51cb5d._.js:165
+:20]
+    [at <anonymous>]
+    at Module.init (
+turbopack:///[turbop
+ack-node]/transforms
+/postcss.ts:43:33) [
+C:\Users\pk655\OneDr
+ive\Desktop\LMS\.nex
+t\build\chunks\[root
+-of-the-server]__6d5
+1cb5d._.js:155:35]
+    at run (turbopac
+k:///[turbopack-node
+]/ipc/evaluate.ts:77
+:20) [C:\Users\pk655
+\OneDrive\Desktop\LM
+S\.next\build\chunks
+\[root-of-the-server
+]__44695d76._.js:429
+:26]
+
+Import trace:
+  Browser:
+    
+./styles/globals.css
+    ./pages/_app.js
+
+
+    at Module.init (
+turbopack:///[turbop
+ack-node]/transforms
+/postcss.ts:43:33) [
+C:\Users\pk655\OneDr
+ive\Desktop\LMS\.nex
+t\build\chunks\[root
+-of-the-server]__6d5
+1cb5d._.js:155:35])
+    at run (turbopac
+k:///[turbopack-node
+]/ipc/evaluate.ts:77
+:20) [C:\Users\pk655
+\OneDrive\Desktop\LM
+S\.next\build\chunks
+\[root-of-the-server
+]__44695d76._.js:429
+:26])
+

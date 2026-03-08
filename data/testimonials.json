@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "David Wilson",
+    "role": "Software Engineer",
+    "content": "The React Masterclass changed my career. The depth of knowledge Sarah shares is unparalleled.",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop&q=60"
+  },
+  {
+    "id": 2,
+    "name": "Maria Garcia",
+    "role": "Junior Designer",
+    "content": "I finally understand UI/UX principles. Kevin is a fantastic teacher who makes complex topics easy.",
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&auto=format&fit=crop&q=60"
+  },
+  {
+    "id": 3,
+    "name": "James Lee",
+    "role": "Marketing Manager",
+    "content": "Our online presence grew by 300% after implementing the strategies from Emily's course.",
+    "avatar": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=400&auto=format&fit=crop&q=60"
+  }
+]

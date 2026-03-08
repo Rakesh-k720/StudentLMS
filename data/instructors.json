@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Sarah Johnson",
+    "role": "Lead Instructor / Data Scientist",
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&auto=format&fit=crop&q=60",
+    "bio": "PhD in Computer Science with 10+ years of experience in AI and Web Development."
+  },
+  {
+    "id": 2,
+    "name": "Kevin Miller",
+    "role": "Senior UI/UX Designer",
+    "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&auto=format&fit=crop&q=60",
+    "bio": "Passionate about creating beautiful, functional, and user-centered digital experiences."
+  },
+  {
+    "id": 3,
+    "name": "Alex Rivera",
+    "role": "Full Stack Architect",
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&auto=format&fit=crop&q=60",
+    "bio": "Helping developers bridge the gap between frontend elegance and backend scale."
+  },
+  {
+    "id": 4,
+    "name": "Emily Chen",
+    "role": "Growth Marketing Specialist",
+    "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&auto=format&fit=crop&q=60",
+    "bio": "Ex-Google marketer specializing in SEO and high-conversion social strategies."
+  }
+]

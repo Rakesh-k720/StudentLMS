@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "Mastering React for Modern Web Development",
+    "description": "Learn complex React patterns, hooks, and performance optimization techniques for high-scale applications.",
+    "instructor": "Dr. Sarah Johnson",
+    "rating": 4.9,
+    "students": 12500,
+    "price": 89.99,
+    "category": "Development",
+    "thumbnail": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800&auto=format&fit=crop&q=60",
+    "lessons": [
+      {"id": "l1", "title": "Introduction to Advanced Hooks", "duration": "15:00", "videoUrl": "https://www.youtube.com/embed/dpw9EHDh2bM"},
+      {"id": "l2", "title": "Understanding Reconciliation", "duration": "22:30", "videoUrl": "https://www.youtube.com/embed/z1S_G8E__zM"},
+      {"id": "l3", "title": "Optimizing with useMemo and useCallback", "duration": "18:45", "videoUrl": "https://www.youtube.com/embed/uojLJFt9SzY"},
+      {"id": "l4", "title": "Client-side Performance Patterns", "duration": "25:00", "videoUrl": "https://www.youtube.com/embed/7X8m-jY9y6k"},
+      {"id": "l5", "title": "Advanced Component Composition", "duration": "20:00", "videoUrl": "https://www.youtube.com/embed/3P_YlsXvT0g"}
+    ]
+  },
+  {
+    "id": 2,
+    "title": "UI/UX Design Secrets for Frontend Developers",
+    "description": "Bridge the gap between design and code. Learn typography, color theory, and accessibility principles.",
+    "instructor": "Kevin Miller",
+    "rating": 4.8,
+    "students": 8400,
+    "price": 74.99,
+    "category": "Design",
+    "thumbnail": "https://images.unsplash.com/photo-1541461946746-820961793858?w=800&auto=format&fit=crop&q=60",
+    "lessons": [
+      {"id": "l1", "title": "Typography Rules for Web", "duration": "12:00", "videoUrl": "https://www.youtube.com/embed/TIDoD9754kU"},
+      {"id": "l2", "title": "Color Theory in Action", "duration": "18:00", "videoUrl": "https://www.youtube.com/embed/L1ZzYOf_u7w"},
+      {"id": "l3", "title": "Designing Intuitive Interfaces", "duration": "21:00", "videoUrl": "https://www.youtube.com/embed/D3_v_x_j-F0"},
+      {"id": "l4", "title": "Accessibility Checklist", "duration": "15:45", "videoUrl": "https://www.youtube.com/embed/W3L-6y9WvSg"},
+      {"id": "l5", "title": "Prototyping with Figma", "duration": "25:00", "videoUrl": "https://www.youtube.com/embed/Gu-6C7Y4FpA"}
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Full Stack Next.js & Node.js Masterclass",
+    "description": "Comprehensive guide to building production-ready apps using Next.js, Prisma, and PostgreSQL.",
+    "instructor": "Alex Rivera",
+    "rating": 4.7,
+    "students": 5600,
+    "price": 99.99,
+    "category": "Development",
+    "thumbnail": "https://images.unsplash.com/photo-1618477388954-7852f32655ec?w=800&auto=format&fit=crop&q=60",
+    "lessons": [
+      {"id": "l1", "title": "Next.js 14 App Router Deep Dive", "duration": "30:00", "videoUrl": "https://www.youtube.com/embed/Sklc_f7KuYc"},
+      {"id": "l2", "title": "Server Actions and Mutations", "duration": "25:00", "videoUrl": "https://www.youtube.com/embed/O-LVEt2p_sA"},
+      {"id": "l3", "title": "Auth with NextAuth.js", "duration": "40:00", "videoUrl": "https://www.youtube.com/embed/066fNoVxsE8"},
+      {"id": "l4", "title": "Prisma & Database Modeling", "duration": "22:00", "videoUrl": "https://www.youtube.com/embed/XmU6fUoF9_Q"},
+      {"id": "l5", "title": "Deployment to Vercel", "duration": "15:00", "videoUrl": "https://www.youtube.com/embed/9P8mASSREYM"}
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Digital Marketing Strategy 2024",
+    "description": "Master SEO, SEM, and Social Media Marketing to grow any business online.",
+    "instructor": "Emily Chen",
+    "rating": 4.6,
+    "students": 15000,
+    "price": 59.99,
+    "category": "Marketing",
+    "thumbnail": "https://images.unsplash.com/photo-1432888622747-4eb9a8f2c1d9?w=800&auto=format&fit=crop&q=60",
+    "lessons": [
+      {"id": "l1", "title": "Modern SEO Fundamentals", "duration": "20:00", "videoUrl": "https://www.youtube.com/embed/1O7q659t_uM"},
+      {"id": "l2", "title": "Google Ads Zero to Hero", "duration": "35:00", "videoUrl": "https://www.youtube.com/embed/6i-vTee_MvE"},
+      {"id": "l3", "title": "Content Strategy for Social", "duration": "18:00", "videoUrl": "https://www.youtube.com/embed/qg9XpD8E5_E"},
+      {"id": "l4", "title": "Email Marketing Automation", "duration": "25:00", "videoUrl": "https://www.youtube.com/embed/XvV3mIEXmCQ"},
+      {"id": "l5", "title": "Analytics and ROI Tracking", "duration": "30:00", "videoUrl": "https://www.youtube.com/embed/w7WofO_Vj0I"}
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Data Science with Python & Scikit-Learn",
+    "description": "Learn to analyze data, create beautiful visualizations, and build predictive models.",
+    "instructor": "Dr. Sarah Johnson",
+    "rating": 4.9,
+    "students": 9200,
+    "price": 109.99,
+    "category": "Data Science",
+    "thumbnail": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&auto=format&fit=crop&q=60",
+    "lessons": [
+      {"id": "l1", "title": "Data Analysis with Pandas", "duration": "45:00", "videoUrl": "https://www.youtube.com/embed/vmEHCJofhsU"},
+      {"id": "l2", "title": "Visualization with Matplotlib", "duration": "30:00", "videoUrl": "https://www.youtube.com/embed/DAQNHzOcO5A"},
+      {"id": "l3", "title": "Scikit-Learn Basics", "duration": "40:00", "videoUrl": "https://www.youtube.com/embed/7X8m-jY9y6k"},
+      {"id": "l4", "title": "Decision Trees & Random Forest", "duration": "35:00", "videoUrl": "https://www.youtube.com/embed/O-LVEt2p_sA"},
+      {"id": "l5", "title": "Neural Networks Introduction", "duration": "50:00", "videoUrl": "https://www.youtube.com/embed/9P8mASSREYM"}
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Business Leadership: Leading Teams to Success",
+    "description": "Develop essential leadership skills, communication strategies, and emotional intelligence.",
+    "instructor": "Alex Rivera",
+    "rating": 4.8,
+    "students": 4300,
+    "price": 79.99,
+    "category": "Business",
+    "thumbnail": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&auto=format&fit=crop&q=60",
+    "lessons": [
+      {"id": "l1", "title": "Emotional Intelligence at Work", "duration": "15:00", "videoUrl": "https://www.youtube.com/embed/Sklc_f7KuYc"},
+      {"id": "l2", "title": "Delegation and Empowerment", "duration": "20:00", "videoUrl": "https://www.youtube.com/embed/D3_v_x_j-F0"},
+      {"id": "l3", "title": "Conflict Resolution Strategies", "duration": "25:00", "videoUrl": "https://www.youtube.com/embed/Gu-6C7Y4FpA"},
+      {"id": "l4", "title": "Leading Remote Teams", "duration": "22:00", "videoUrl": "https://www.youtube.com/embed/W3L-6y9WvSg"},
+      {"id": "l5", "title": "Creating a Visionary Culture", "duration": "30:00", "videoUrl": "https://www.youtube.com/embed/TIDoD9754kU"}
+    ]
+  }
+]
