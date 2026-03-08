@@ -26,8 +26,8 @@ export default function Home() {
 
       <main>
         {/* Hero Section */}
-        <section className="relative pt-16 pb-32 overflow-hidden">
-          <div className="absolute top-0 right-0 -z-10 w-1/2 h-full bg-primary-50 rounded-l-[100px]"></div>
+        <section className="relative pt-10 md:pt-16 pb-20 md:pb-32 overflow-hidden">
+          <div className="absolute top-0 right-0 -z-10 w-full md:w-1/2 h-full bg-primary-50 rounded-b-[50px] md:rounded-l-[100px]"></div>
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
               <motion.div
@@ -42,17 +42,17 @@ export default function Home() {
                   </span>
                   New Courses Available
                 </div>
-                <h1 className="text-5xl md:text-7xl font-extrabold text-gray-900 leading-tight mb-6">
+                <h1 className="text-4xl md:text-7xl font-extrabold text-gray-900 leading-tight mb-6">
                   Unlock Your <span className="text-primary-600">Potential</span> with Expert Learning
                 </h1>
                 <p className="text-xl text-gray-700 mb-8 leading-relaxed max-w-lg font-medium">
                   Access 1,000+ premium courses from world-class instructors. Master the skills that matter today.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4">
-                  <button className="bg-primary-600 text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-primary-700 transition-all flex items-center justify-center gap-2 shadow-lg shadow-primary-200">
+                  <button className="bg-primary-600 text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-primary-700 transition-all flex items-center justify-center gap-2 shadow-lg shadow-primary-200 w-full sm:w-auto">
                     Explore Courses <ArrowRight className="h-5 w-5" />
                   </button>
-                  <button className="bg-white text-gray-900 border-2 border-gray-100 px-8 py-4 rounded-xl font-bold text-lg hover:bg-gray-50 transition-all flex items-center justify-center gap-2">
+                  <button className="bg-white text-gray-900 border-2 border-gray-100 px-8 py-4 rounded-xl font-bold text-lg hover:bg-gray-50 transition-all flex items-center justify-center gap-2 w-full sm:w-auto">
                     <Play className="h-5 w-5 fill-current" /> Watch Demo
                   </button>
                 </div>
@@ -87,13 +87,13 @@ export default function Home() {
                   alt="Students Learning" 
                   className="rounded-3xl shadow-2xl relative z-10"
                 />
-                <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl z-20 flex items-center gap-4 border border-gray-100 animate-bounce-slow">
-                  <div className="bg-green-100 p-3 rounded-full">
-                    <CheckCircle className="h-6 w-6 text-green-600" />
+                <div className="absolute -bottom-4 md:-bottom-6 -left-4 md:-left-6 bg-white p-4 md:p-6 rounded-2xl shadow-xl z-20 flex items-center gap-4 border border-gray-100 animate-bounce-slow">
+                  <div className="bg-green-100 p-2 md:p-3 rounded-full">
+                    <CheckCircle className="h-5 w-5 md:h-6 md:w-6 text-green-600" />
                   </div>
                   <div>
-                    <p className="text-sm font-bold text-gray-900">Course Completed</p>
-                    <p className="text-xs text-gray-600 font-medium">Skill verified by expert</p>
+                    <p className="text-xs md:text-sm font-bold text-gray-900">Course Completed</p>
+                    <p className="text-[10px] md:text-xs text-gray-600 font-medium">Skill verified by expert</p>
                   </div>
                 </div>
                 <div className="absolute top-1/2 -right-8 h-32 w-32 bg-primary-600/10 rounded-full blur-3xl -z-10"></div>
